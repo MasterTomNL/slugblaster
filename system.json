@@ -2,10 +2,10 @@
   "id": "slugblaster",
   "title": "Slugblaster",
   "description": "A Slugblaster system.",
-  "version": "0.9.11",
+  "version": "0.9.12",
   "compatibility": {
     "minimum": 12,
-    "verified": 13
+    "verified": 14
   },
   "authors": [{ "name": "Tom van der Lek" }],
   "esmodules": ["slugblaster.mjs"],
