@@ -25,33 +25,34 @@ With Mikey's permission I've added a bunch of information from the official Slug
 
 
 ## Version history
-* 0.1 - Initial release (not finished)
-* 0.2 - Improved functionality
-* 0.3 - Added Compendium packs
-* 0.3.1 - All Signature devices (incl. mods) added
-* 0.4 - Signature bugfix, better factions and action rolls
-* 0.4.1 - Small update to factions
-* 0.4.2 - Small update to fame levels
-* 0.5 - More improvements and small visual fixes
-* 0.6 - Runs, Monsters, Factions and more
-* 0.6.1 - Crew traits restored to PC
-* 0.6.2 - Small fixes to delete factions and save perks
-* 0.6.3 - Remove existing traits and gear when drag-dropping playbooks
-* 0.6.4 - Added Scenes (multiverse and welcome) to the Compedium
-* 0.6.5 - Bugfix: allow deleting and adding of SignatureMods
-* 0.6.6 - Bugfix: add components on "In the Lab" rolls to player
-* 0.6.7 - Add Boost and Kick to player sheet
-* 0.7 - Added Portal Discovery and tweaked some character sheet visuals
-* 0.8 - Added "Being Good" to downtime section and improved beats and signature mods
-* 0.8.1 - Added board visuals and updated rollable tables for Foundry Appv2
-* 0.8.2 - Added gear crafting and improved some visuals for signature devices and mods
-* 0.8.3 - Bugfix: Fractures and Slam, Doom and Legacy saving
-* 0.8.4 - Major language file overhaul and small bugfixes
-* 0.8.5 - Small Compendium update
-* 0.8.6 - Traits/Beats now cost Style or Trouble
-* 0.8.7 - Added Fame rewards to Fame sheet
-* 0.9 - Crew Fame and perks revamped and now costs (crew) style as well
-* 0.9.5 - Complete restructure of the component (now Foundry APPv2 compliant)
-* 0.9.6 - NPC actors added
-* 0.9.7 - DragDrop of items and traits is restored
+* 0.9.12 - Foundry v14 verified
 * 0.9.9 - I was caught in the plot... sereendipity save me!!
+* 0.9.7 - DragDrop of items and traits is restored
+* 0.9.6 - NPC actors added
+* 0.9.5 - Complete restructure of the component (now Foundry APPv2 compliant)
+* 0.9 - Crew Fame and perks revamped and now costs (crew) style as well
+* 0.8.7 - Added Fame rewards to Fame sheet
+* 0.8.6 - Traits/Beats now cost Style or Trouble
+* 0.8.5 - Small Compendium update
+* 0.8.4 - Major language file overhaul and small bugfixes
+* 0.8.3 - Bugfix: Fractures and Slam, Doom and Legacy saving
+* 0.8.2 - Added gear crafting and improved some visuals for signature devices and mods
+* 0.8.1 - Added board visuals and updated rollable tables for Foundry Appv2
+* 0.8 - Added "Being Good" to downtime section and improved beats and signature mods
+* 0.7 - Added Portal Discovery and tweaked some character sheet visuals
+* 0.6.7 - Add Boost and Kick to player sheet
+* 0.6.6 - Bugfix: add components on "In the Lab" rolls to player
+* 0.6.5 - Bugfix: allow deleting and adding of SignatureMods
+* 0.6.4 - Added Scenes (multiverse and welcome) to the Compedium
+* 0.6.3 - Remove existing traits and gear when drag-dropping playbooks
+* 0.6.2 - Small fixes to delete factions and save perks
+* 0.6.1 - Crew traits restored to PC
+* 0.6 - Runs, Monsters, Factions and more
+* 0.5 - More improvements and small visual fixes
+* 0.4.2 - Small update to fame levels
+* 0.4.1 - Small update to factions
+* 0.4 - Signature bugfix, better factions and action rolls
+* 0.3.1 - All Signature devices (incl. mods) added
+* 0.3 - Added Compendium packs
+* 0.2 - Improved functionality
+* 0.1 - Initial release (not finished)
